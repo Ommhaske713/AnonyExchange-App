@@ -38,7 +38,7 @@
     "framer-motion": "^12.4.7",
     "lucide-react": "^0.469.0",
     "mongoose": "^8.9.3",
-    "next": "^15.1.4",
+    "next": "15.1.11",
     "next-auth": "^4.24.11",
     "nodemailer": "^6.9.16",
     "react": "^19.0.0",
